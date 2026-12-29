@@ -1,0 +1,249 @@
+{
+  "main": {
+    "id": "47a685bbc2db83fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea96c399c48e3c4b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32a45feaa69feb0c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "recursion/Reverse String.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Reverse String"
+            }
+          },
+          {
+            "id": "cd0015b8161f42e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "graph/Undirected Graph Cycle — BFS (GFG).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Undirected Graph Cycle — BFS (GFG)"
+            }
+          },
+          {
+            "id": "37d84b6cc0f3f97b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "greedy/Job Sequencing Problem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Job Sequencing Problem"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7fb8cc6303f41800",
+    "type": "split",
+    "children": [
+      {
+        "id": "dfd4de03d18d5482",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b591d1c5044850d7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "288167bc25ce7e65",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "756535479e3a81bc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 418.6429100036621
+  },
+  "right": {
+    "id": "401369292dbfb1dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "c59256130382c35a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "694fa37d5dfa35ef",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "recursion/Valid Palindrome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a4cace29bff99291",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "recursion/Valid Palindrome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "00bb96428d29230d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "26b7de79dac55d65",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2766ae281b839958",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "recursion/Valid Palindrome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "37d84b6cc0f3f97b",
+  "lastOpenFiles": [
+    "greedy/Jump Game II.md",
+    "greedy/Job Sequencing Problem.md",
+    "greedy/Shortest Job First.md",
+    "greedy/Jump Game.md",
+    "greedy/Lemonade Change.md",
+    "greedy/Assign Cookies.md",
+    "recursion/Rat in a Maze.md",
+    "greedy",
+    "recursion/Permutation Sequence.md",
+    "recursion/Palindrome Partitioning.md",
+    "recursion/Count Inversions.md",
+    "graph/Implementing Dijkstra Algorithm (GFG).md",
+    "graph/Minimum Multiplications to Reach End (GFG).md",
+    "graph/Path With Minimum Effort (LeetCode).md",
+    "graph/Shortest Distance in a Binary Maze (GFG).md",
+    "graph/Shortest Path in Weighted Undirected Graph (GFG).md",
+    "graph/Undirected Graph Cycle — BFS (GFG).md",
+    "graph/Undirected Graph Cycle — DFS (GFG).md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "recursion/Valid Palindrome.md",
+    "graph",
+    "recursion/Reverse String.md",
+    "recursion/recursion_introduction.md",
+    "Welcome.md",
+    "recursion"
+  ]
+}

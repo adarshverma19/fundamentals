@@ -41,12 +41,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "greedy/Job Sequencing Problem.md",
+                "file": "greedy/Valid Parenthesis String.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Job Sequencing Problem"
+              "title": "Valid Parenthesis String"
             }
           }
         ],
@@ -219,8 +222,10 @@
   },
   "active": "37d84b6cc0f3f97b",
   "lastOpenFiles": [
-    "greedy/Jump Game II.md",
+    "greedy/Candy.md",
+    "greedy/Valid Parenthesis String.md",
     "greedy/Job Sequencing Problem.md",
+    "greedy/Jump Game II.md",
     "greedy/Shortest Job First.md",
     "greedy/Jump Game.md",
     "greedy/Lemonade Change.md",
